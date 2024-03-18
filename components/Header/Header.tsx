@@ -35,7 +35,7 @@ const Header:React.FC = () => {
                     </div>
                     <ul className="flex gap-6">
                         <li><Link href="/">Главная</Link></li>
-                        <li><Link href="/partner">Сотрудничество</Link></li>
+                        <li><Link href="/poverka">Заказать поверку</Link></li>
                         <li><Link href="/about">О компании</Link></li>
                         <li><Link href="/contact">Контакты</Link></li>
                     </ul>

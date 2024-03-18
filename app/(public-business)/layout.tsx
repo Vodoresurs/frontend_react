@@ -3,7 +3,7 @@ import { Roboto } from "next/font/google";
 import Header from '@/components/Header/Header';
 import Footer from '@/components/Footer/Footer';
 import { CityProvider } from '@/app/providers/CityProvider'
-import "./globals.css";
+import "../globals.css";
 
 
 const roboto = Roboto({
@@ -12,8 +12,8 @@ const roboto = Roboto({
 });
 
 export const metadata: Metadata = {
-  title: "Единая Региональная Метрологическая Служба",
-  description: "Поверка водосчетчиков",
+  title: "Бизнес на поверке счётчиков под ключ",
+  description: "Поверка водосчетчиков на дому. Помощь с аккредитацией, поставка оборудования.",
 };
 
 
@@ -27,6 +27,7 @@ export default function RootLayout({
     <html lang="ru">
       <body className={roboto.className}>
         <CityProvider>
+          <p>ROOT LAYOUT</p>
           <Header />
           {children}
           <Footer />
