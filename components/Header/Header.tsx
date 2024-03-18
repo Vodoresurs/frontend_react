@@ -20,7 +20,7 @@ const Header:React.FC = () => {
     return (
         <header className="">
             <div className="bg-gradient-to-b from-slate-100 to-gray-50 border-slate-100 border-b">
-                <div className="flex justify-between w-[1196px] m-auto py-2 items-center text-gray-400 text-sm">
+                <div className="flex justify-between max-w-screen-xl m-auto py-2 items-center text-gray-400 text-sm">
                     <CityChange />
                     <a href="/admin">
                         <Image src={`/signin_icon.svg`} className="inline mr-2" alt="logo" width="16" height="16"/>
@@ -29,7 +29,7 @@ const Header:React.FC = () => {
                 </div>
             </div>
             <div className="bg-white">
-                <div className="flex justify-between w-[1196px] m-auto py-4 items-center">
+                <div className="flex justify-between max-w-screen-xl m-auto py-4 items-center">
                     <div className="w-[270px]">
                         <Image src={`/Logo_site.svg`} alt="logo" width="200" height="200"/>
                     </div>

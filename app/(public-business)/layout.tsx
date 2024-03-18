@@ -5,7 +5,6 @@ import Footer from '@/components/Footer/Footer';
 import { CityProvider } from '@/app/providers/CityProvider'
 import "../globals.css";
 
-
 const roboto = Roboto({
   subsets: ["latin"],
   weight: "400"
@@ -16,8 +15,6 @@ export const metadata: Metadata = {
   description: "Поверка водосчетчиков на дому. Помощь с аккредитацией, поставка оборудования.",
 };
 
-
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -27,7 +24,6 @@ export default function RootLayout({
     <html lang="ru">
       <body className={roboto.className}>
         <CityProvider>
-          <p>ROOT LAYOUT</p>
           <Header />
           {children}
           <Footer />

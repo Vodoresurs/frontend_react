@@ -3,7 +3,6 @@ export default function PoverkaLayout ({children}: {
 }) {
     return (
         <div>
-            <h2>POVERKA</h2>
             {children}
         </div>
     );
