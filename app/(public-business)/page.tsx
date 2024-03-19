@@ -2,6 +2,7 @@
 import Image from "next/image";
 import { motion, easeIn } from 'framer-motion'
 import { CheckCircleIcon } from '@heroicons/react/24/outline'
+import ProductList from "@/components/ProductList/ProductList";
 
 export default function Home() {
   return (
@@ -145,91 +146,7 @@ export default function Home() {
     {/* PRODUCTS */}
     <section className="max-w-screen-xl mx-auto my-10">
       <h2 className="text-3xl font-semibold">Оборудование</h2>
-      <div className="flex justify-between gap-4 py-4 items-center">
-
-        
-        <div className="w-full pb-8 h-[420px] max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-            <a href="#">
-                <img className="p-5 rounded-t-lg" src="placeholder.webp" alt="product image" />
-            </a>
-            
-            <div className="flex h-1/2 flex-col justify-between gap-4 px-5 pb-5">
-              <div className="flex flex-col	gap-4">
-                <a href="#">
-                    <h5 className="text-xl font-semibold tracking-tight text-gray-900 dark:text-white">УПСЖ 5П</h5>
-                </a>
-                <p className="text-xs text-gray-900 dark:text-white">Легкое управление
-                  Прочный корпус
-                  Длинная непрерывная работа 36ч. Проливки и фиксации данных
-                  Надёжная
-                  Беспроводной пульт проводной пульт 6 метров</p>
-              </div>
-                <div className="flex items-center justify-between">
-                    <span className="text-2xl font-bold text-dark-sea dark:text-white">150 000 руб.</span>
-                    <a href="#" className="text-white bg-dark-sea hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Заказать</a>
-                </div>
-            </div>
-        </div>
-        <div className="w-full pb-8 h-[420px] max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-            <a href="#">
-                <img className="p-5 rounded-t-lg" src="placeholder.webp" alt="product image" />
-            </a>
-            <div className="flex h-1/2 flex-col justify-between gap-4 px-5 pb-5">
-              <div className="flex flex-col gap-4">
-                <a href="#">
-                    <h5 className="text-xl font-semibold tracking-tight text-gray-900 dark:text-white">ВПУ-Энерго М</h5>
-                </a>
-                <p className="text-xs text-gray-900 dark:text-white">Беспроводной пульт
-                  Небольшой вес
-                  Дополнительные опции: A и B</p>
-              </div>
-              <div className="flex items-center justify-between">
-                  <span className="text-2xl font-bold text-dark-sea dark:text-white">195 000 руб.</span>
-                  <a href="#" className="text-white bg-dark-sea hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Заказать</a>
-              </div>
-            </div>
-        </div>
-        <div className="w-full pb-8 h-[420px] max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-            <a href="#">
-                <img className="p-5 rounded-t-lg" src="placeholder.webp" alt="product image" />
-            </a>
-            <div className="flex h-1/2 flex-col justify-between gap-4 px-5 pb-5">
-              <div className="flex flex-col	gap-4">
-                <a href="#">
-                    <h5 className="text-xl font-semibold tracking-tight text-gray-900 dark:text-white">УППА-3А</h5>
-                </a>
-                <p className="text-xs text-gray-900 dark:text-white">Автоматизированная
-                  Нет необходимости приобретать дополнительное оборудование
-                  Легкая
-                  Передача данных напрямую в Аршин</p>
-              </div>
-                <div className="flex items-center justify-between">
-                    <span className="text-2xl font-bold text-dark-sea dark:text-white">270 000 руб.</span>
-                    <a href="#" className="text-white bg-dark-sea hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Заказать</a>
-                </div>
-            </div>
-        </div>
-        <div className="w-full pb-8 h-[420px] max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
-            <a href="#">
-                <img className="p-5 rounded-t-lg" src="placeholder.webp" alt="product image" />
-            </a>
-            
-            <div className="flex h-1/2 flex-col justify-between gap-4 px-5 pb-5">
-              <div className="flex flex-col	gap-4">
-                <a href="#">
-                    <h5 className="text-xl font-semibold tracking-tight text-gray-900 dark:text-white">Комплект метролога</h5>
-                </a>
-                <p className="text-xs text-gray-900 dark:text-white">Секундомер механический СОПпр-2а-3-000
-                  Термометр контактный цифровой с выносным датчиком ИТ-17 С-01
-                  Термогигрометр автономный ИВА-6Н-Д</p>
-              </div>
-                <div className="flex items-center justify-between">
-                    <span className="text-2xl font-bold text-dark-sea dark:text-white">55 000 руб.</span>
-                    <a href="#" className="text-white bg-dark-sea hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">Заказать</a>
-                </div>
-            </div>
-        </div>
-      </div>  
+      <ProductList />  
     </section>
 
     {/* SUPPLY */}
