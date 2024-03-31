@@ -150,7 +150,51 @@ export default function Home() {
     </section>
 
     {/* SUPPLY */}
-    <section className="max-w-screen-xl mx-auto my-10">
+    <section className="max-w-screen-xl m-auto rounded-xl bg-gray-100 ">
+      <div className="w-full bg-meters-ad bg-cover bg-bottom p-12 rounded-xl h-[600px] flex flex-col items-center	justify-between">
+        <div className="w-2/3 ">
+          <h2 className="text-3xl text-center font-semibold mb-8">Поставка счётчиков воды</h2>
+          <div className="flex flex-wrap justify-center">
+            <div className="p-2">
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Широкий ассортимент</p>
+              </div>
+            </div>
+            <div className="p-2">
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Оптовая цена</p>
+              </div>
+            </div>
+            <div className="p-2">
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Всегда в наличии</p>
+              </div>
+            </div>
+            <div className="p-2">
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Свежая поверка на 6 лет</p>
+              </div>
+            </div>
+            <div className="p-2">
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Гарантия замены</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <a href="#" className="w-40 inline-flex items-center justify-center px-5 py-3 mr-3 text-base font-medium text-center text-white rounded-lg bg-sky-400 hover:bg-sky-500 focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-900">
+              Заказать
+              <svg className="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clipRule="evenodd"></path></svg>
+            </a>
+      </div>
+    </section>
+    {/* <section className="max-w-screen-xl mx-auto my-10">
       <h2 className="text-3xl font-semibold mb-4">Поставка счётчиков воды</h2>
       <ul className="list-disc ml-5">
         <li>Широкий ассортимент</li>
@@ -160,7 +204,10 @@ export default function Home() {
         <li>Гарантия замены</li>
         <li>С нами очень удобно</li>
       </ul>
-    </section>
+      <a href="#" className="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-gray-900 border border-gray-300 rounded-lg hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-gray-800">
+          Заказать
+      </a>
+    </section> */}
 
     {/* COURSE */}
     <section className="max-w-screen-xl mx-auto my-10">
@@ -184,8 +231,8 @@ export default function Home() {
     <section>
     
         <div className="max-w-screen-xl m-auto py-20">
-        <h2 className="text-3xl font-semibold mb-4">Схема работы с нами</h2>
-          <div className="w-4/6 m-auto text-sm">
+        <h2 className="text-3xl text-center font-semibold mb-10">Схема работы с нами</h2>
+          <div className="w-5/6 m-auto text-sm">
             <ul className="flex justify-center">
               <li className="w-1/4 p-2">
                 <div className="rounded-full w-10 h-10 bg-sky-400 mb-4 flex justify-center">
