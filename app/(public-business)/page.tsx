@@ -1,15 +1,16 @@
 'use client'
 import Image from "next/image";
 import { motion, easeIn } from 'framer-motion'
-import { CheckCircleIcon } from '@heroicons/react/24/outline'
+import { CheckCircleIcon, EnvelopeIcon, UserIcon, ClipboardDocumentCheckIcon, ArrowLongRightIcon, BanknotesIcon, ClipboardDocumentIcon } from '@heroicons/react/24/outline'
 import ProductList from "@/components/ProductList/ProductList";
+
 
 export default function Home() {
   return (
     <>
     {/* HERO */}
       <section className="bg-white dark:bg-gray-900">
-        <div className="grid max-w-screen-xl px-4 mx-auto lg:gap-8 xl:gap-0 lg:py-28 lg:grid-cols-12">
+        <div className="grid max-w-screen-xl px-4 mx-auto lg:gap-8 xl:gap-0 lg:pt-28 lg:pb-16 lg:grid-cols-12">
             <div className="mr-auto place-self-center lg:col-span-7">
                 <h1 className="max-w-2xl mb-4 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-5xl dark:text-white">Бизнес на счётчиках. Организуем «Под ключ»</h1>
                 <p className="max-w-2xl pb-16 font-light text-gray-600 lg:mb-8 md:text-lg lg:text-xl dark:text-gray-400">Быстро окупаемый от 2-х мес.</p>
@@ -36,38 +37,37 @@ export default function Home() {
     </section>
 
     {/* FEATURES */}
-    <section>
-      
-      <div className="flex justify-between gap-4 w-[1280px] mx-auto mb-16 py-4 items-baseline flex-wrap ">
-        <a href="#" className="w-1/4 grow bg-gradient-to-b from-gray-50 to-slate-100 border rounded-md:bg-slate-200 focus:ring-4 focus:outline-none focus:ring-gray-300 text-black rounded-lg inline-flex gap-2 items-center justify-center px-4 py-4 dark:bg-gray-700 dark:hover:bg-gray-600 dark:focus:ring-gray-700 shadow-md">
-          <CheckCircleIcon className="h-6 w-6" />
-          <div className="font-sans text-sm font-semibold">Профессиональная переподготовка</div>
-        </a>
-        <a href="#" className="w-1/4 grow bg-gradient-to-b from-gray-50 to-slate-100 border rounded-md:bg-slate-200 focus:ring-4 focus:outline-none focus:ring-gray-300 text-black rounded-lg inline-flex gap-2 items-center justify-center px-4 py-4 dark:bg-gray-700 dark:hover:bg-gray-600 dark:focus:ring-gray-700 shadow-md">
-          <CheckCircleIcon className="h-6 w-6" />
-          <div className="font-sans text-sm font-semibold">Оборудование рассрочка / аренда</div>
-        </a>
-        <a href="#" className="w-1/4 grow bg-gradient-to-b from-gray-50 to-slate-100 border rounded-md:bg-slate-200 focus:ring-4 focus:outline-none focus:ring-gray-300 text-black rounded-lg inline-flex gap-2 items-center justify-center px-4 py-4 dark:bg-gray-700 dark:hover:bg-gray-600 dark:focus:ring-gray-700 shadow-md">
-          <CheckCircleIcon className="h-6 w-6" />
-          <div className="font-sans text-sm font-semibold">Аттестат аккредитации</div>
-        </a>
-        <a href="#" className="w-1/4 grow bg-gradient-to-b from-gray-50 to-slate-100 border rounded-md:bg-slate-200 focus:ring-4 focus:outline-none focus:ring-gray-300 text-black rounded-lg inline-flex gap-2 items-center justify-center px-4 py-4 dark:bg-gray-700 dark:hover:bg-gray-600 dark:focus:ring-gray-700 shadow-md">
-          <CheckCircleIcon className="h-6 w-6" />
-          <div className="font-sans text-sm font-semibold">Франшиза по поверке счетчиков</div>
-        </a>
-        <a href="#" className="w-1/4 grow bg-gradient-to-b from-gray-50 to-slate-100 border rounded-md:bg-slate-200 focus:ring-4 focus:outline-none focus:ring-gray-300 text-black rounded-lg inline-flex gap-2 items-center justify-center px-4 py-4 dark:bg-gray-700 dark:hover:bg-gray-600 dark:focus:ring-gray-700 shadow-md">
-          <CheckCircleIcon className="h-6 w-6" />
-          <div className="font-sans text-sm font-semibold">Аренда сайта</div>
-        </a>
-        <a href="#" className="w-1/4 grow bg-gradient-to-b from-gray-50 to-slate-100 border rounded-md:bg-slate-200 focus:ring-4 focus:outline-none focus:ring-gray-300 text-black rounded-lg inline-flex gap-2 items-center justify-center px-4 py-4 dark:bg-gray-700 dark:hover:bg-gray-600 dark:focus:ring-gray-700 shadow-md">
-          <CheckCircleIcon className="h-6 w-6" />
-          <div className="font-sans text-sm font-semibold">Поставка счетчиков</div>
-        </a>
+    <section className="bg-white">
+      <div className="flex flex-nowrap justify-between gap-4 w-[1280px] mx-auto mb-20 pb-8 items-baseline flex-wrap ">
+        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+          <h3 className="text-lg font-black">ОБОРУДОВАНИЕ</h3>
+          <p className="text-sm">рассрочка, аренда</p>
+        </div>
+        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+          <h3 className="text-lg font-black">ПЕРЕПОДГОТОВКА</h3>
+          <p className="text-sm">с профессионалами</p>
+        </div>
+        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+          <h3 className="text-lg font-black">АККРЕДИТАЦИЯ</h3>
+          <p className="text-sm">аттестат аккредитации</p>
+        </div>
+        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+          <h3 className="text-lg font-black">ВОДОСЧЕТЧИКИ</h3>
+          <p className="text-sm">поставка счетчиков</p>
+        </div>
+        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+          <h3 className="text-lg font-black">ФРАНШИЗА</h3>
+          <p className="text-sm">по поверке счетчиков</p>
+        </div>
+        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+          <h3 className="text-lg font-black">АРЕНДА САЙТА</h3>
+          <p className="text-sm">по поверке счетчиков</p>
+        </div>
       </div>
     </section>
 
     {/* FRANCHISE */}
-    <section className="max-w-screen-xl m-auto rounded-xl bg-gray-100 pb-6">
+    <section className="max-w-screen-xl m-auto rounded-xl bg-gray-100 pb-6 my-20">
       <div className="flex w-full bg-business-ad bg-cover p-12 rounded-xl">
         <div className="w-1/2 bg-white  h-full p-8 rounded-xl shadow-2xl">
           <h2 className="w-2/3 mb-8 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Франшиза поверка счетчиков воды</h2>
@@ -144,8 +144,8 @@ export default function Home() {
     </section>
 
     {/* PRODUCTS */}
-    <section className="max-w-screen-xl mx-auto my-10">
-      <h2 className="text-3xl font-semibold">Оборудование</h2>
+    <section className="max-w-screen-xl mx-auto my-20">
+      <h2 className="p-8 text-center text-gray-600 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Оборудование</h2>
       <ProductList />  
     </section>
 
@@ -153,7 +153,7 @@ export default function Home() {
     <section className="max-w-screen-xl m-auto rounded-xl bg-gray-100 ">
       <div className="w-full bg-meters-ad bg-cover bg-bottom p-12 rounded-xl h-[600px] flex flex-col items-center	justify-between">
         <div className="w-2/3 ">
-          <h2 className="text-3xl text-center font-semibold mb-8">Поставка счётчиков воды</h2>
+        <h2 className="pb-8 text-center text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Поставка счётчиков воды</h2>
           <div className="flex flex-wrap justify-center">
             <div className="p-2">
               <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
@@ -194,24 +194,11 @@ export default function Home() {
             </a>
       </div>
     </section>
-    {/* <section className="max-w-screen-xl mx-auto my-10">
-      <h2 className="text-3xl font-semibold mb-4">Поставка счётчиков воды</h2>
-      <ul className="list-disc ml-5">
-        <li>Широкий ассортимент</li>
-        <li>Оптовая цена</li>
-        <li>Всегда в наличии</li>
-        <li>Свежая поверка на 6 лет</li>
-        <li>Гарантия замены</li>
-        <li>С нами очень удобно</li>
-      </ul>
-      <a href="#" className="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-gray-900 border border-gray-300 rounded-lg hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-gray-800">
-          Заказать
-      </a>
-    </section> */}
 
     {/* COURSE */}
     <section className="max-w-screen-xl mx-auto my-10">
-      <h2 className="text-3xl font-semibold mb-4">Курс: Специалист по метрологии</h2>
+    <h2 className="p-8 text-center text-gray-600 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Курс: Специалист по метрологии</h2>
+      
       <p>Данный курс позволит Вам освоить специальность «Метрология и метрологическое обеспечение». И получить все знания и навыки, необходимые для успешной деятельности</p>
       <a href="#" className="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-gray-900 border border-gray-300 rounded-lg hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-gray-800">
           Начать обучение
@@ -228,63 +215,80 @@ export default function Home() {
     </section>
     
     {/* STEPS */}
-    <section>
-    
-        <div className="max-w-screen-xl m-auto py-20">
-        <h2 className="text-3xl text-center font-semibold mb-10">Схема работы с нами</h2>
-          <div className="w-5/6 m-auto text-sm">
-            <ul className="flex justify-center">
-              <li className="w-1/4 p-2">
-                <div className="rounded-full w-10 h-10 bg-sky-400 mb-4 flex justify-center">
-                  <span className="w-9 h-9 my-auto px-3 py-2 block text-white rounded-full border-2 border-white font-bold">1</span>
-                </div>
-                <h3 className="font-bold mb-4">Подача заявки</h3>
-                
-              </li>
-              <li className="w-1/4 p-2">
-                <div className="rounded-full w-10 h-10 bg-sky-400 mb-4 flex justify-center">
-                  <span className="w-9 h-9 my-auto px-3 py-2 block text-white rounded-full border-2 border-white font-bold">2</span>
-                </div>
-                <h3 className="font-bold mb-4">Консультация от эксперта</h3>
-                
-              </li>
-              <li className="w-1/4 p-2">
-                <div className="rounded-full w-10 h-10 bg-sky-400 mb-4 flex justify-center">
-                  <span className="w-9 h-9 my-auto px-3 py-2 block text-white rounded-full border-2 border-white font-bold">3</span>
-                </div>
-                <h3 className="font-bold mb-4">Подготовка договора и документов</h3>
-                
-              </li>
-              <li className="w-1/4 p-2">
-                <div className="rounded-full w-10 h-10 bg-sky-400 mb-4 flex justify-center">
-                  <span className="w-9 h-9 my-auto px-3 py-2 block text-white rounded-full border-2 border-white font-bold">4</span>
-                </div>
-                <h3 className="font-bold mb-4">Оплата услуг </h3>
-                
-              </li>
-              <li className="w-1/4 p-2">
-                <div className="rounded-full w-10 h-10 bg-sky-400 mb-4 flex justify-center">
-                  <span className="w-9 h-9 my-auto px-3 py-2 block text-white rounded-full border-2 border-white font-bold">4</span>
-                </div>
-                <h3 className="font-bold mb-4">Получене документов </h3>
-                
-              </li>
-            </ul>
+    <section className="max-w-screen-xl mx-auto my-20">
+      <h2 className="mb-20 text-center text-gray-600 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Схема работы с нами</h2>
+      <div>
+        <div className="flex">
+          <div className="w-1/5 text-center px-3">
+            <div className="bg-gray-300 text-dark-sea rounded-lg flex items-center justify-center border border-gray-200">
+              <div className="w-1/3 bg-transparent h-20 flex items-center justify-center icon-step">
+                <EnvelopeIcon className="h-8 w-8"/>
+              </div>
+              <div className="w-2/3 bg-gray-200 h-24 flex flex-col items-center justify-center px-1 rounded-r-lg body-step">
+                <h2 className="font-bold text-sm">Подача заявки</h2>
+              </div>
+            </div>
+          </div>
+          <div className="flex-1 flex items-center justify-center">
+            <ArrowLongRightIcon className="h-8 w-8 text-gray-300"/>
+          </div>
+          <div className="w-1/5 text-center px-3">
+            <div className="bg-gray-300 text-dark-sea rounded-lg flex items-center justify-center border border-gray-200">
+              <div className="w-1/3 bg-transparent h-20 flex items-center justify-center icon-step">
+                <UserIcon className="h-8 w-8"/>
+              </div>
+              <div className="w-2/3 bg-gray-200 h-24 flex flex-col items-center justify-center px-1 rounded-r-lg body-step">
+                <h2 className="font-bold text-sm">Консультация от эксперта</h2>
+              </div>
+            </div>
+          </div>
+          <div className="flex-1 flex items-center justify-center">
+            <ArrowLongRightIcon className="h-8 w-8 text-gray-300"/>
+          </div>
+          <div className="w-1/5 text-center px-3">
+            <div className="bg-gray-300 text-dark-sea rounded-lg flex items-center justify-center border border-gray-200">
+              <div className="w-1/3 bg-transparent h-20 flex items-center justify-center icon-step">
+                <ClipboardDocumentIcon className="h-8 w-8"/>
+              </div>
+              <div className="w-2/3 bg-gray-200 h-24 flex flex-col items-center justify-center px-1 rounded-r-lg body-step">
+                <h2 className="font-bold text-sm">Подготовка договора и документов</h2>
+              </div>
+            </div>
+          </div>
+          <div className="flex-1 flex items-center justify-center">
+            <ArrowLongRightIcon className="h-8 w-8 text-gray-300"/>
+          </div>
+          <div className="w-1/5 text-center px-3">
+            <div className="bg-gray-300 text-dark-sea rounded-lg flex items-center justify-center border border-gray-200">
+              <div className="w-1/3 bg-transparent h-20 flex items-center justify-center icon-step">
+                <BanknotesIcon className="h-8 w-8"/>
+              </div>
+              <div className="w-2/3 bg-gray-200 h-24 flex flex-col items-center justify-center px-1 rounded-r-lg body-step">
+                <h2 className="font-bold text-sm">Оплата услуг</h2>
+              </div>
+            </div>
+          </div>
+          <div className="flex-1 flex items-center justify-center">
+            <ArrowLongRightIcon className="h-8 w-8 text-gray-300"/>
+          </div>
+          <div className="w-1/5 text-center px-3">
+            <div className="bg-gray-300 text-dark-sea rounded-lg flex items-center justify-center border border-gray-200">
+              <div className="w-1/3 bg-transparent h-20 flex items-center justify-center icon-step">
+                <ClipboardDocumentCheckIcon className="h-8 w-8"/>
+              </div>
+              <div className="w-2/3 bg-gray-200 h-24 flex flex-col items-center justify-center px-1 rounded-r-lg body-step">
+                <h2 className="font-bold text-sm">Получене документов</h2>
+              </div>
+            </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
     
 
     {/* WEBSITE */}
     <section className="max-w-screen-xl mx-auto my-10">
-      <h2 className="text-3xl font-semibold mb-4">Аренда сайта от 1500 руб.</h2>
-      <p>Получай дополнительный поток заявок</p>
-      <ol className="ml-5">
-        <li>Быстрый запуск 1-2 дня</li>
-        <li>Доверие клиентов</li>
-        <li>Низкая цена</li>
-        <li>Настройка и техническая поддержка</li>
-      </ol>
+      
       <h3>Преимущества аренды сайта</h3>
       <ol className="ml-5">
         <li>Звонки: Вы моментально получаете звонки и заявки</li>
@@ -295,12 +299,61 @@ export default function Home() {
         <li>Поисковая оптимизация: Начинаем продвигать сайт с первого дня</li>
       </ol>
     </section>
+    <section className="max-w-screen-xl m-auto rounded-xl bg-gray-100 ">
+      <div className="w-full relative bg-gradient-to-r from-dark-sea to-blue-500 p-12 rounded-xl h-[400px] flex flex-col  justify-between text-white">
+        <div className="w-2/3 ">
+        <h2 className="pb-8 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Аренда сайта от 1500 руб.</h2>
+          <div className="flex flex-wrap gap-3">
+            <div>
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Быстрый запуск 1-2 дня</p>
+              </div>
+            </div>
+            <div>
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Доверие клиентов</p>
+              </div>
+            </div>
+            <div>
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Настройка и техническая поддержка</p>
+              </div>
+            </div>
+            <div>
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Низкая цена</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <a href="#" className="w-40 inline-flex items-center justify-center px-5 py-3 mr-3 text-base font-medium text-center text-gray-900 rounded-lg bg-white hover:bg-slate-200 focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-900">
+              Заказать
+              <svg className="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clipRule="evenodd"></path></svg>
+            </a>
+            <motion.img className="m-auto absolute bottom-0 right-10 -z-1"src="/website.png" alt="Счетчик воды" width="600" height="500"
+              initial={{ opacity: 0, scale: 0.5 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              viewport={{ once: true, amount: 1 }}
+              transition={{
+                duration: 0.5,
+                delay: 0.5,
+                ease: [0, 0.71, 0.2, 1.01]
+              }}
+            />
+      </div>
+      
+    </section>
 
      {/* WELCOME */}
-     <section className="max-w-screen-xl mx-auto my-10">
+     {/* <section className="max-w-screen-xl mx-auto my-10">
       <h2 className="text-3xl font-semibold mb-4">Приглашаем к сотрудничеству</h2>
       <a href="tel:+79066764160">+7 (906) 676-41-60</a>
-    </section>
+    </section> */}
     
     </>
   );
