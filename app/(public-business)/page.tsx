@@ -1,7 +1,7 @@
 'use client'
 import Image from "next/image";
 import { motion, easeIn } from 'framer-motion'
-import { CheckCircleIcon, EnvelopeIcon, UserIcon, ClipboardDocumentCheckIcon, ArrowLongRightIcon, BanknotesIcon, ClipboardDocumentIcon } from '@heroicons/react/24/outline'
+import { CheckCircleIcon, EnvelopeIcon, UserIcon, ClipboardDocumentCheckIcon, ArrowLongRightIcon, BanknotesIcon, ClipboardDocumentIcon, VideoCameraIcon, DocumentIcon } from '@heroicons/react/24/outline'
 import ProductList from "@/components/ProductList/ProductList";
 
 
@@ -10,17 +10,43 @@ export default function Home() {
     <>
     {/* HERO */}
       <section className="bg-white dark:bg-gray-900">
-        <div className="grid max-w-screen-xl px-4 mx-auto lg:gap-8 xl:gap-0 lg:pt-28 lg:pb-16 lg:grid-cols-12">
+        <div className="grid max-w-screen-xl px-4 mx-auto lg:gap-8 xl:gap-0 lg:py-20 lg:grid-cols-12">
             <div className="mr-auto place-self-center lg:col-span-7">
-                <h1 className="max-w-2xl mb-4 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-5xl dark:text-white">Бизнес на счётчиках. Организуем «Под ключ»</h1>
-                <p className="max-w-2xl pb-16 font-light text-gray-600 lg:mb-8 md:text-lg lg:text-xl dark:text-gray-400">Быстро окупаемый от 2-х мес.</p>
-                <a href="#" className="inline-flex items-center justify-center px-5 py-3 mr-3 text-base font-medium text-center text-white rounded-lg bg-sky-400 hover:bg-sky-500 focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-900">
-                    Заказать звонок
-                    <svg className="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clipRule="evenodd"></path></svg>
-                </a>
-                <a href="#" className="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-gray-900 border border-gray-300 rounded-lg hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-gray-800">
-                    Узнать подробнее
-                </a> 
+            
+                <motion.h1
+                  initial={{ opacity: 0, y: 50 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{
+                    duration: 1,
+                    ease: [0, 0.71, 0.2, 1.01]
+                  }}
+                  className="max-w-2xl mb-8 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-5xl dark:text-white">Бизнес на счётчиках. Организуем «Под ключ»</motion.h1>
+                <motion.p
+                  initial={{ opacity: 0, y: 50 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{
+                    duration: 1,
+                    delay: 0.2,
+                    ease: [0, 0.71, 0.2, 1.01]
+                  }}
+                  className="max-w-2xl pb-16 font-light text-gray-600 lg:mb-8 md:text-lg lg:text-xl dark:text-gray-400">Быстро окупаемый от 2-х месяцев</motion.p>
+                <motion.div className=""
+                  initial={{ opacity: 0, y: 50 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{
+                    duration: 1,
+                    delay: 0.4,
+                    ease: [0, 0.71, 0.2, 1.01]
+                  }}
+                >
+                  <a href="#" className="inline-flex items-center justify-center px-5 py-3 mr-3 text-base font-medium text-center text-white rounded-lg bg-sky-400 hover:bg-sky-500 focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-900">
+                      Заказать звонок
+                      <svg className="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clipRule="evenodd"></path></svg>
+                  </a>
+                  <a href="#" className="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-gray-900 border border-gray-300 rounded-lg hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-gray-800">
+                      Узнать подробнее
+                  </a>
+                </motion.div>
             </div>
             <div className="hidden lg:mt-0 lg:col-span-5 lg:flex">
             <motion.img className="m-auto"src="/water-meter_a.png" alt="Счетчик воды" width="500" height="500"
@@ -39,30 +65,79 @@ export default function Home() {
     {/* FEATURES */}
     <section className="bg-white">
       <div className="flex flex-nowrap justify-between gap-4 w-[1280px] mx-auto mb-20 pb-8 items-baseline flex-wrap ">
-        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
+          initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{
+              duration: 1,
+              delay: 1,
+              ease: [0, 0.71, 0.2, 1.01]
+            }}
+        >
           <h3 className="text-lg font-black">ОБОРУДОВАНИЕ</h3>
           <p className="text-sm">рассрочка, аренда</p>
-        </div>
-        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+        </motion.div>
+        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
+          initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{
+              duration: 1,
+              delay: 1.1,
+              ease: [0, 0.71, 0.2, 1.01]
+            }}
+        >
           <h3 className="text-lg font-black">ПЕРЕПОДГОТОВКА</h3>
           <p className="text-sm">с профессионалами</p>
-        </div>
-        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
-          <h3 className="text-lg font-black">АККРЕДИТАЦИЯ</h3>
+        </motion.div>
+        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
+          initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{
+              duration: 1,
+              delay: 1.2,
+              ease: [0, 0.71, 0.2, 1.01]
+            }}
+        >
+         <h3 className="text-lg font-black">АККРЕДИТАЦИЯ</h3>
           <p className="text-sm">аттестат аккредитации</p>
-        </div>
-        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+        </motion.div>
+        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
+          initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{
+              duration: 1,
+              delay: 1.3,
+              ease: [0, 0.71, 0.2, 1.01]
+            }}
+        >
           <h3 className="text-lg font-black">ВОДОСЧЕТЧИКИ</h3>
           <p className="text-sm">поставка счетчиков</p>
-        </div>
-        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+        </motion.div>
+        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
+          initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{
+              duration: 1,
+              delay: 1.4,
+              ease: [0, 0.71, 0.2, 1.01]
+            }}
+        >
           <h3 className="text-lg font-black">ФРАНШИЗА</h3>
           <p className="text-sm">по поверке счетчиков</p>
-        </div>
-        <div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600">
+        </motion.div>
+        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
+          initial={{ opacity: 0, x: 50 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{
+              duration: 1,
+              delay: 1.5,
+              ease: [0, 0.71, 0.2, 1.01]
+            }}
+        >
           <h3 className="text-lg font-black">АРЕНДА САЙТА</h3>
           <p className="text-sm">по поверке счетчиков</p>
-        </div>
+        </motion.div>
+        
       </div>
     </section>
 
@@ -73,7 +148,7 @@ export default function Home() {
       viewport={{ once: true, amount: 0.1 }}
       transition={{
         duration: 0.5,
-        delay: 0.5,
+        delay: 0.1,
         ease: [0, 0.71, 0.2, 1.01]
       }}
       className="max-w-screen-xl m-auto rounded-xl bg-gray-100 pb-6 my-20">
@@ -161,7 +236,7 @@ export default function Home() {
     </section>
 
     {/* SUPPLY */}
-    <section className="max-w-screen-xl m-auto rounded-xl bg-gray-100 ">
+    <section className="max-w-screen-xl m-auto rounded-xl bg-gray-100 my-20">
       <div className="w-full bg-meters-ad bg-cover bg-bottom p-12 rounded-xl h-[600px] flex flex-col items-center	justify-between">
         <div className="w-2/3 ">
         <h2 className="pb-8 text-center text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Поставка счётчиков воды</h2>
@@ -207,23 +282,154 @@ export default function Home() {
     </section>
 
     {/* COURSE */}
-    <section className="max-w-screen-xl mx-auto my-10">
-    <h2 className="p-8 text-center text-gray-600 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Курс: Специалист по метрологии</h2>
+    <section className="max-w-screen-xl mx-auto my-20">
       
-      <p>Данный курс позволит Вам освоить специальность «Метрология и метрологическое обеспечение». И получить все знания и навыки, необходимые для успешной деятельности</p>
-      <a href="#" className="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-gray-900 border border-gray-300 rounded-lg hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-gray-800">
-          Начать обучение
-      </a>
+      
+      <div className="w-full relative bg-gradient-to-r from-sky-200/60 to-sky-200 p-12 rounded-xl flex flex-col justify-between gap-8">
+        <div className="w-2/3 ">
+          <h2 className="pb-8 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Курс: Специалист по метрологии</h2>
+          <p className="w-2/3">Данный курс позволит Вам освоить специальность <strong>«Метрология и метрологическое обеспечение»</strong>. И получить все знания и навыки, необходимые для успешной деятельности</p>
+          
+        </div>
+        <div className="flex gap-3">
+            <div>
+              <div className="rounded-xl p-2 inline-flex items-center gap-2 bg-white bg-opacity-0 hover:bg-opacity-20">
+                <ClipboardDocumentCheckIcon className="h-8 w-8"/>
+                <p>диплом о профессиональной переподготовке</p>
+              </div>
+            </div>
+            <div>
+              <div className="rounded-xl p-2 inline-flex items-center gap-2 bg-white bg-opacity-0 hover:bg-opacity-20">
+                <VideoCameraIcon className="h-8 w-8"/>
+                <p>возможность дистанционной защиты</p>
+              </div>
+            </div>
+            {/* 
+            <div>
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Настройка и техническая поддержка</p>
+              </div>
+            </div>
+            <div>
+              <div className="rounded-xl p-4 shadow-sm inline-flex gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
+                <CheckCircleIcon className="h-6 w-6"/>
+                <p>Низкая цена</p>
+              </div>
+            </div> */}
+          </div>
+        <div>
+          <a href="#" className="w-60 inline-flex items-center justify-center px-5 py-3 mr-3 text-base font-medium text-center text-white rounded-lg bg-sky-400 hover:bg-sky-500 focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-900">
+              Начать обучение
+              <svg className="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clipRule="evenodd"></path></svg>
+          </a>
+          <a href="#" className="w-60 inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-gray-900 border border-gray-300 rounded-lg hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-gray-800">
+              Показать программу
+          </a>
+        </div>
+          <motion.img className="m-auto absolute bottom-0 right-20 -z-1"src="/worker.png" alt="метролог" width="350" height="400"
+            initial={{ opacity: 0, scale: 0.5 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true, amount: 1 }}
+            transition={{
+              duration: 0.5,
+              delay: 0.1,
+              ease: [0, 0.71, 0.2, 1.01]
+            }}
+          />
+      </div>
     </section>
     
     {/* ACCREDITATION */}
-    <section className="max-w-screen-xl mx-auto my-10">
-      <h2 className="text-3xl font-semibold mb-4">Помощь в получение аккредитации для поверки счетчиков воды</h2>
-      <p>Подтверждение компетентности / аудит</p>
-      <p>Стоимость аккредитация на поверку счетчиков воды</p>
-      <p>Помощь в получение аккредитации	от 140 000 рублей</p>
-      <p>Полное сопровождение	от 250 000 рублей</p>
-    </section>
+    {/* <section className="max-w-screen-xl mx-auto my-10"> */}
+      {/* <h2 className="text-3xl font-semibold mb-4">Помощь в получение аккредитации для поверки счетчиков воды</h2> */}
+        <section className="bg-white dark:bg-gray-900">
+          <div className="py-8 px-4 mx-auto max-w-screen-xl lg:py-16 lg:px-6">
+            <div className="mx-auto max-w-screen-md text-center mb-8 lg:mb-12">
+              <h2 className="mb-4 text-4xl tracking-tight font-extrabold text-gray-900 dark:text-white">Помощь в получение аккредитации для поверки счетчиков воды</h2>
+              <p className="mb-5 font-light text-gray-500 sm:text-xl dark:text-gray-400">Подтверждение компетентности / аудит</p>
+              Стоимость аккредитация на поверку счетчиков воды
+            </div>
+            <div className="space-y-8 lg:grid lg:grid-cols-2 sm:gap-6 xl:gap-10 lg:space-y-0">
+              
+              <div className="flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow dark:border-gray-600 xl:p-8 dark:bg-gray-800 dark:text-white">
+                <h3 className="mb-4 text-2xl font-semibold">Помощь в получение аккредитации</h3>
+                <p className="font-light text-gray-500 sm:text-lg dark:text-gray-400">Помощь в получение аккредитации.</p>
+                <div className="flex justify-center items-baseline my-8">
+                  <span className="mr-2 text-5xl font-extrabold">от 140 000 </span>
+                  <span className="text-gray-500 dark:text-gray-400">руб.</span>
+                </div>
+                
+                <ul role="list" className="mb-8 space-y-4 text-left">
+                  <li className="flex items-center space-x-3">
+                    
+                    <svg className="flex-shrink-0 w-5 h-5 text-green-500 dark:text-green-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path></svg>
+                    <span>Помощь в подборе оборудования</span>
+                  </li>
+                  <li className="flex items-center space-x-3">
+                    
+                    <svg className="flex-shrink-0 w-5 h-5 text-green-500 dark:text-green-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path></svg>
+                    <span>Подготовка всех документов под ключ</span>
+                  </li>
+                  
+                  
+                  <li className="flex items-center space-x-3">
+                    
+                    <svg className="flex-shrink-0 w-5 h-5 text-green-500 dark:text-green-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path></svg>
+                    <span>Консультация по оформлению</span>
+                  </li>
+                </ul>
+                <a href="#" className="text-white bg-primary-600 hover:bg-primary-700 focus:ring-4 focus:ring-primary-200 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:text-white  dark:focus:ring-primary-900">Get started</a>
+              </div>
+              
+              <div className="flex flex-col p-6 mx-auto max-w-lg text-center text-gray-900 bg-white rounded-lg border border-gray-100 shadow dark:border-gray-600 xl:p-8 dark:bg-gray-800 dark:text-white">
+                <h3 className="mb-4 text-2xl font-semibold">Полное сопровождение	</h3>
+                <p className="font-light text-gray-500 sm:text-lg dark:text-gray-400">Полное сопровождение. Полное сопровождение.</p>
+                <div className="flex justify-center items-baseline my-8">
+                  <span className="mr-2 text-5xl font-extrabold">от 250 000 </span>
+                  <span className="text-gray-500 dark:text-gray-400">руб.</span>
+                </div>
+                
+                <ul role="list" className="mb-8 space-y-4 text-left">
+                  <li className="flex items-center space-x-3">
+                   
+                    <svg className="flex-shrink-0 w-5 h-5 text-green-500 dark:text-green-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path></svg>
+                    <span>Помощь в подборе оборудования</span>
+                  </li>
+                  <li className="flex items-center space-x-3">
+                  
+                    <svg className="flex-shrink-0 w-5 h-5 text-green-500 dark:text-green-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path></svg>
+                    <span>Обучение сотрудников</span>
+                  </li>
+                  <li className="flex items-center space-x-3">
+                   
+                    <svg className="flex-shrink-0 w-5 h-5 text-green-500 dark:text-green-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path></svg>
+                    <span>Подготовка всех документов под ключ</span>
+                  </li>
+                  <li className="flex items-center space-x-3">
+              
+                    <svg className="flex-shrink-0 w-5 h-5 text-green-500 dark:text-green-400" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd"></path></svg>
+                    <span>В вашем распоряжение наш штат опытных и высоко квалифицированных сотрудников</span>
+                  </li>
+                  
+                </ul>
+                <a href="#" className="text-white bg-primary-600 hover:bg-primary-700 focus:ring-4 focus:ring-primary-200 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:text-white  dark:focus:ring-primary-900">Get started</a>
+              </div>
+   
+              {/* <div className="flex flex-col p-6 mx-auto max-w-lg text-gray-900 bg-white rounded-lg border border-gray-100 shadow dark:border-gray-600 xl:p-8 dark:bg-gray-800 dark:text-white">
+                <h3 className="mb-4 text-2xl font-semibold">Enterprise</h3>
+                <p className="font-light text-gray-500 sm:text-lg dark:text-gray-400">Аккредитация пройдет успешно, если использовать консультационные услуги от специализированной компании, которая работает с аккредитацией каждый день. Заручившись поддержкой профессионалов, фирма, занимающаяся счетчиками по учету воды, быстро и беспроблемно получит аттестат, и сможет приступить к работе. Поверка аппаратуры, особенно если речь идет про счетчик, требует много знаний от специалистов. Поэтому перед выдачей аттестата, ФСА тщательно проверяет поверителей.</p>
+                
+                
+                <a href="#" className="text-white bg-primary-600 hover:bg-primary-700 focus:ring-4 focus:ring-primary-200 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:text-white  dark:focus:ring-primary-900">Get started</a>
+              </div> */}
+            </div>
+          </div>
+        </section>
+      
+      <p></p>
+      <p></p>
+    {/* </section> */}
     
     {/* STEPS */}
     <section className="max-w-screen-xl mx-auto my-20">
@@ -288,7 +494,7 @@ export default function Home() {
                 <ClipboardDocumentCheckIcon className="h-8 w-8"/>
               </div>
               <div className="w-2/3 bg-gray-200 h-24 flex flex-col items-center justify-center px-1 rounded-r-lg body-step">
-                <h2 className="font-bold text-sm">Получене документов</h2>
+                <h2 className="font-bold text-sm">Получение документов</h2>
               </div>
             </div>
           </div>
@@ -298,7 +504,7 @@ export default function Home() {
     
 
     {/* WEBSITE */}
-    <section className="max-w-screen-xl mx-auto my-10">
+    {/* <section className="max-w-screen-xl mx-auto my-10">
       
       <h3>Преимущества аренды сайта</h3>
       <ol className="ml-5">
@@ -309,7 +515,7 @@ export default function Home() {
         <li>Персонализация: Доработка под индивидуальные требования</li>
         <li>Поисковая оптимизация: Начинаем продвигать сайт с первого дня</li>
       </ol>
-    </section>
+    </section> */}
     <section className="max-w-screen-xl m-auto rounded-xl bg-gray-100 ">
       <div className="w-full relative bg-gradient-to-r from-dark-sea to-blue-500 p-12 rounded-xl h-[400px] flex flex-col  justify-between text-white">
         <div className="w-2/3 ">
