@@ -70,7 +70,7 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             transition={{
               duration: 1,
-              delay: 1.4,
+              delay: 1.1,
               ease: [0, 0.71, 0.2, 1.01]
             }}
         >
@@ -95,7 +95,7 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             transition={{
               duration: 1,
-              delay: 1.1,
+              delay: 1.3,
               ease: [0, 0.71, 0.2, 1.01]
             }}
         >
@@ -107,7 +107,7 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             transition={{
               duration: 1,
-              delay: 1,
+              delay: 1.4,
               ease: [0, 0.71, 0.2, 1.01]
             }}
         >
@@ -119,7 +119,7 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             transition={{
               duration: 1,
-              delay: 1.3,
+              delay: 1.5,
               ease: [0, 0.71, 0.2, 1.01]
             }}
         >
@@ -132,7 +132,7 @@ export default function Home() {
             animate={{ opacity: 1, x: 0 }}
             transition={{
               duration: 1,
-              delay: 1.5,
+              delay: 1.6,
               ease: [0, 0.71, 0.2, 1.01]
             }}
         >
