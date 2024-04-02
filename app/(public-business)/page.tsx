@@ -67,8 +67,19 @@ export default function Home() {
     </section>
 
     {/* FRANCHISE */}
-    <section className="max-w-screen-xl m-auto rounded-xl bg-gray-100 pb-6 my-20">
-      <div className="flex w-full bg-business-ad bg-cover p-12 rounded-xl">
+    <motion.section
+      initial={{ opacity: 0, scale: 0.8 }}
+      whileInView={{ opacity: 1, scale: 1 }}
+      viewport={{ once: true, amount: 0.1 }}
+      transition={{
+        duration: 0.5,
+        delay: 0.5,
+        ease: [0, 0.71, 0.2, 1.01]
+      }}
+      className="max-w-screen-xl m-auto rounded-xl bg-gray-100 pb-6 my-20">
+      <div
+        
+        className="flex w-full bg-business-ad bg-cover p-12 rounded-xl">
         <div className="w-1/2 bg-white  h-full p-8 rounded-xl shadow-2xl">
           <h2 className="w-2/3 mb-8 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Франшиза поверка счетчиков воды</h2>
           {/* <p className="text-xl">Получите подробную консультацию по телефону</p> */}
@@ -141,7 +152,7 @@ export default function Home() {
         
         
       </div>
-    </section>
+    </motion.section>
 
     {/* PRODUCTS */}
     <section className="max-w-screen-xl mx-auto my-20">
