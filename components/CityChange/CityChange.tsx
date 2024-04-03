@@ -49,11 +49,12 @@ export default function CityChange() {
 
     return (
         <div className="relative">
-            <div className="underline decoration-dotted cursor-pointer" onClick={handleClick}>{currentCity.name}</div>
-            {isListShowing && <div className="absolute top-8 -left-4 bg-white p-4 shadow-lg rounded-md border z-10">
+            
+            <div className=" cursor-pointer select-none " onClick={handleClick}> <span className="text-lg mr-2 text-dark-sea">{currentCity.name}</span><span className="underline decoration-dotted">изменить</span> </div>
+            {isListShowing && <div className="absolute top-10 w-max -left-4 bg-white p-8 shadow-lg rounded-md border z-10">
                 {cities
-                    ? <ul className="flex flex-col whitespace-nowrap gap-3 gap-x-2 text-black flex-wrap">
-                        {cities.map((city, i) => <li key={i} onClick={() => handleCityClick(city)} className="hover:text-sky-400 cursor-pointer">{city.name}</li>)
+                    ? <ul className="flex flex-col h-96 whitespace-nowrap gap-6 gap-x-2 text-black flex-wrap">
+                        {cities.map((city, i) => <li key={i} onClick={() => handleCityClick(city)} className="hover:text-sky-400 cursor-pointer w-40 text-base text-ellipsis overflow-hidden">{city.name}</li>)
                             
                         }
                     </ul>

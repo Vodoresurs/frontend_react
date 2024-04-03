@@ -22,14 +22,15 @@ const Header:React.FC = () => {
             <div className="bg-gradient-to-b from-slate-100 to-gray-50 border-slate-100 border-b">
                 <div className="flex justify-between max-w-screen-xl m-auto py-2 items-center text-gray-400 text-sm">
                     <CityChange />
-                    <a href="/admin">
-                        <Image src={`/signin_icon.svg`} className="inline mr-2" alt="logo" width="16" height="16"/>
-                        <span>Вход для партнёров</span>
-                    </a>
+                    <div className="font-extrabold text-xl text-dark-sea">
+                        
+                        <a href={`tel:${currentCity.phones[0]}`}>{phone}</a>
+                    </div>
                 </div>
+                
             </div>
             <div className="bg-white">
-                <div className="flex justify-between max-w-screen-xl m-auto py-4 items-center">
+                <div className="flex justify-between max-w-screen-xl m-auto pt-6 pb-4 items-center">
                     <div className="w-[270px]">
                         <Image src={`/Logo_site.svg`} alt="logo" width="200" height="200"/>
                     </div>
@@ -39,9 +40,11 @@ const Header:React.FC = () => {
                         <li><Link href="/about">О компании</Link></li>
                         <li><Link href="/contact">Контакты</Link></li>
                     </ul>
-                    <div className="font-extrabold text-xl text-dark-sea">
-                        <a href={`tel:${currentCity.phones[0]}`}>{phone}</a>
-                    </div>
+                    <a href="/admin">
+                        <Image src={`/signin_icon.svg`} className="inline mr-2" alt="logo" width="16" height="16"/>
+                        <span>Вход для партнёров</span>
+                    </a>
+                    
                 </div>
             </div>
             
