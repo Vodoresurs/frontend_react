@@ -45,7 +45,7 @@ export const CityProvider: React.FC<CityContextProps> = ({ children }) => {
         }
     }
     localStorage.setItem('currentCity', JSON.stringify(currentCity));
-  }, [])
+  }, []) // eslint-disable-line
 
   useEffect(() => {
     if (currentCity.id !== defaultCity.id) {
