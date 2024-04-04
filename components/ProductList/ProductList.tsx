@@ -60,7 +60,7 @@ const ProductList: React.FC = () => {
         {products.map(product => (
         <div key={product.id} className="w-full max-w-sm bg-white border border-gray-200 rounded-lg shadow dark:bg-gray-800 dark:border-gray-700">
             <a href="#">
-                <Image className="p-5 mx-auto rounded-t-lg h-[177px] aspect-square object-contain" src={`https://aquapoverka.ru${product.image}`} alt="product image" />
+                <Image className="p-5 mx-auto rounded-t-lg h-[177px] aspect-square object-contain" src={`https://aquapoverka.ru${product.image}`} alt="product image" width="177" height="177"/>
             </a>
             
             <div className="flex h-1/2 flex-col justify-between gap-4 px-5 pb-5">

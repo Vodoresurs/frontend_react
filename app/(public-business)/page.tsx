@@ -3,283 +3,20 @@ import Image from "next/image";
 import { motion, easeIn } from 'framer-motion'
 import { CheckCircleIcon, EnvelopeIcon, UserIcon, ClipboardDocumentCheckIcon, ArrowLongRightIcon, BanknotesIcon, ClipboardDocumentIcon, VideoCameraIcon, PhoneIcon } from '@heroicons/react/24/outline'
 import ProductList from "@/components/ProductList/ProductList";
+import Hero from "@/components/Blocks/Hero";
+import Franchise from "@/components/Blocks/Franchise";
 
 
 export default function Home() {
   return (
     <>
     {/* HERO */}
-      <section className="bg-white dark:bg-gray-900">
-        <div className="grid max-w-screen-xl px-4 mx-auto lg:gap-8 xl:gap-0 lg:py-20 lg:grid-cols-12">
-            <div className="mr-auto place-self-center lg:col-span-7">
-            
-                <motion.h1
-                  initial={{ opacity: 0, y: 50 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{
-                    duration: 1,
-                    ease: [0, 0.71, 0.2, 1.01]
-                  }}
-                  className="max-w-2xl mb-8 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-5xl dark:text-white">Бизнес на счётчиках. Организуем «Под ключ»</motion.h1>
-                <motion.p
-                  initial={{ opacity: 0, y: 50 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{
-                    duration: 1,
-                    delay: 0.2,
-                    ease: [0, 0.71, 0.2, 1.01]
-                  }}
-                  className="max-w-2xl pb-16 font-light text-gray-600 lg:mb-8 md:text-lg lg:text-xl dark:text-gray-400">Быстро окупаемый от 2-х месяцев</motion.p>
-                <motion.div className=""
-                  initial={{ opacity: 0, y: 50 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{
-                    duration: 1,
-                    delay: 0.4,
-                    ease: [0, 0.71, 0.2, 1.01]
-                  }}
-                >
-                  <a href="#" className="inline-flex items-center justify-center px-5 py-3 mr-3 text-base font-medium text-center text-white rounded-lg bg-sky-400 hover:bg-sky-500 focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-900">
-                      Позвонить
-                      <svg className="w-5 h-5 ml-2 -mr-1" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fillRule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clipRule="evenodd"></path></svg>
-                  </a>
-                  <a href="#" className="inline-flex items-center justify-center px-5 py-3 text-base font-medium text-center text-gray-900 border border-gray-300 rounded-lg hover:bg-gray-100 focus:ring-4 focus:ring-gray-100 dark:text-white dark:border-gray-700 dark:hover:bg-gray-700 dark:focus:ring-gray-800">
-                    +7 (950) 745-3445
-                  </a>
-                </motion.div>
-            </div>
-            <div className="hidden lg:mt-0 lg:col-span-5 lg:flex">
-            <motion.img className="m-auto"src="/water-meter_a.png" alt="Счетчик воды" width="500" height="500"
-              initial={{ opacity: 0, scale: 0.5 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{
-                duration: 0.5,
-                delay: 0.4,
-                ease: [0, 0.71, 0.2, 1.01]
-              }}
-            />
-            </div>                
-        </div>
-    </section>
-
-    {/* FEATURES */}
-    <section className="bg-white">
-      <div className="flex flex-nowrap justify-between gap-4 w-[1280px] mx-auto mb-20 pb-8 items-baseline flex-wrap ">
-      <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
-          initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{
-              duration: 1,
-              delay: 1.1,
-              ease: [0, 0.71, 0.2, 1.01]
-            }}
-        >
-          <a href="#franchise">
-            <h3 className="text-lg font-black">ФРАНШИЗА</h3>
-          </a>
-          <p className="text-sm">по поверке счетчиков</p>
-        </motion.div>
-        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
-          initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{
-              duration: 1,
-              delay: 1.2,
-              ease: [0, 0.71, 0.2, 1.01]
-            }}
-        >
-          
-          <a href="#accreditation">
-            <h3 className="text-lg font-black">АККРЕДИТАЦИЯ</h3>
-          </a>
-          <p className="text-sm">помощь в получении</p>
-        </motion.div>
-        
-        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
-          initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{
-              duration: 1,
-              delay: 1.3,
-              ease: [0, 0.71, 0.2, 1.01]
-            }}
-        >
-          <a href="#firm">
-            <h3 className="text-lg font-black">ПОКУПКА ФИРМЫ</h3>
-          </a>
-          <p className="text-sm">по поверке счетчиков</p>
-        </motion.div>
-        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
-          initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{
-              duration: 1,
-              delay: 1.4,
-              ease: [0, 0.71, 0.2, 1.01]
-            }}
-        >
-          <a href="#products">
-            <h3 className="text-lg font-black">ОБОРУДОВАНИЕ</h3>
-          </a>
-          <p className="text-sm">рассрочка, аренда</p>
-        </motion.div>
-        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
-          initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{
-              duration: 1,
-              delay: 1.5,
-              ease: [0, 0.71, 0.2, 1.01]
-            }}
-        >
-          <a href="#supply">
-            <h3 className="text-lg font-black">ВОДОСЧЕТЧИКИ</h3>
-          </a>
-          <p className="text-sm">поставка счетчиков</p>
-        </motion.div>
-        
-        <motion.div className="px-6 py-4 bg-sky-100 bg-opacity-70	rounded-md text-center text-sky-600"
-          initial={{ opacity: 0, x: 50 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{
-              duration: 1,
-              delay: 1.6,
-              ease: [0, 0.71, 0.2, 1.01]
-            }}
-        >
-          <a href="#website">
-            <h3 className="text-lg font-black">АРЕНДА САЙТА</h3>
-          </a>
-          <p className="text-sm">для онлайн заявок</p>
-        </motion.div>
-        
-      </div>
-    </section>
-
-    {/* FRANCHISE */}
+    <Hero />
     
+    {/* FRANCHISE */}
+    <Franchise />
 
-      <motion.section
-        initial={{ opacity: 0, scale: 0.8 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        viewport={{ once: true, amount: 0.1 }}
-        transition={{
-          duration: 0.5,
-          delay: 0.1,
-          ease: [0, 0.71, 0.2, 1.01]
-        }}
-        id="franchise"
-        className="w-full m-auto bg-gray-100 mt-20">
-        <div className="bg-dark-sea/80 py-14 text-white">
-          <div className="max-w-screen-xl mx-auto ">
-          <h2 className="pb-8 text-3xl font-extrabold  tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Франшиза поверка счетчиков воды</h2>
-            <div className="flex flex w-full gap-8">
-              
-              <div className="w-1/2">
-                {/* <p className="text-xl">Получите подробную консультацию по телефону</p> */}
-                
-                <div className="flex flex-col gap-3 mb-10">
-
-                  
-
-                  <div>
-                    <div>
-                      <div className="rounded-xl p-2 inline-flex items-center gap-2 hover:bg-opacity-20">
-                        <CheckCircleIcon className="h-12 w-12 rounded-xl p-2 bg-white/10" />
-                        <p>Окупаемость 2-3 месяца</p>
-                      </div>
-                    </div>
-                    <div>
-                      <div className="rounded-xl p-2 inline-flex items-center gap-2 hover:bg-opacity-20">
-                      <CheckCircleIcon className="h-12 w-12 rounded-xl p-2 bg-white/10" />
-                        <p>Чистая прибыль с 1-го месяца работы</p>
-                      </div>
-                    </div>
-                    <div>
-                      <div className="rounded-xl p-2 inline-flex items-center gap-2 hover:bg-opacity-20">
-                      <CheckCircleIcon className="h-12 w-12 rounded-xl p-2 bg-white/10" />
-                        <p>Доход от 100 тыс.рублей в месяц</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  
-                </div>
-                <div className="flex items-baseline text-xl font-extrabold gap-8">
-                    <div className="flex items-center">
-                      <PhoneIcon className="h-6 w-6"/>
-                      <a className="px-2" href="tel:+79066764160">+7 (906) 676-41-60</a>
-                    </div>
-                    <div className="flex items-center">
-                      <EnvelopeIcon className="h-6 w-6"/>
-                      <a className="px-2" href="mailto:info@aquapoverka.ru">info@aquapoverka.ru</a>
-                    </div>
-                  </div>
-              </div>
-              
-              <div className="w-1/2">
-                <Image className="w-full float-bottom rounded-xl object-cover" src="/business-ad.png" alt="франшиза" width="500" height="500"></Image>
-              </div>
-            </div>
-            
-          </div>
-        </div>
-
-        <div className="max-w-screen-xl mx-auto py-10">
-          <h2 className="py-8 text-dark-sea text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Что входит в франшизу</h2>
-          <p className="pb-4 text-gray-500">Мы собрали полную базу знаний, по всем аспектам работы: организация бизнес процессов, общение с клиентами, поиск партнеров,запуск рекламных компаний и т.д. В базе хранятся все необходимые документы для работы, материалы для рекламы и прочее.</p>
-          <div className="flex flex-wrap">
-            <div className="w-1/2 p-2">
-              <div className="bg-white rounded-xl p-4 shadow-sm">
-                <h3 className="font-semibold mb-4">Аккредитация на осуществление деятельности</h3>
-                <p className="text-gray-500">Полный комплект документов для осуществления легитимной деятельности по поверке счетчиков</p>
-              </div>
-            </div>
-            <div className="w-1/2 p-2">
-              <div className="bg-white rounded-xl p-4 shadow-sm">
-                <h3 className="font-semibold mb-4">Полное техническое сопровождение и поддержка на всех этапах</h3>
-                <p className="text-gray-500">Мы на связи в любое время, все вопросы решаем вместе и оперативно. За вами будет закреплен менеджер с большим опытом работы</p>
-              </div>
-            </div>
-            <div className="w-1/2 p-2">
-              <div className="bg-white rounded-xl p-4 shadow-sm">
-                <h3 className="font-semibold mb-4">SEO сайт</h3>
-                <p className="text-gray-500">Многостраничный сайт с мобильной версией. Сайтом занимается отдельный SEO - специалист, и комплексно продвигает по определенному городу, чтобы вы получали больше клиентов</p>
-              </div>
-            </div>
-            <div className="w-1/2 p-2">
-              <div className="bg-white rounded-xl p-4 shadow-sm">
-                <h3 className="font-semibold mb-4">Обучающие материалы</h3>
-                <p className="text-gray-500">Обучение по развитию компании как в онлайн так и в оффлайн направлении. Так же работа с потенциальными партнерами, регламент проведения переговоров, скрипты и т.д.</p>
-              </div>
-            </div>
-            <div className="w-1/2 p-2">
-              <div className="bg-white rounded-xl p-4 shadow-sm">
-                <h3 className="font-semibold mb-4">Доступ к базе нормативных материалов</h3>
-                <p className="text-gray-500">Доступ к обучающей базе знаний, вырезки из законов, положений и основам методик поверки</p>
-              </div>
-            </div>
-            <div className="w-1/2 p-2">
-              <div className="bg-white rounded-xl p-4 shadow-sm">
-                <h3 className="font-semibold mb-4">Юридическое сопровождение</h3>
-                <p className="text-gray-500">Помощь во всех юридических аспектах: от регистрации ИП до составления всевозможных договоров и писем</p>
-              </div>
-            </div>
-            <div className="w-1/2 p-2">
-              <div className="bg-white rounded-xl p-4 shadow-sm">
-                <h3 className="font-semibold mb-4">Оптимизированный Landing page</h3>
-                <p className="text-gray-500">Лендинг, оптимизирован и удобно разработан под все устрайства. Многие упускают это из вида, и теряют трафик с мобильных устройств</p>
-              </div>
-            </div>
-            <div className="w-1/2 p-2">
-              <div className="bg-white rounded-xl p-4 shadow-sm">
-                <h3 className="font-semibold mb-4">Фирменный стиль и все полиграфические материалы</h3>
-                <p className="text-gray-500">Готовый брендбук от визиток до листовок. Все разработано и готово к печати.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </motion.section>
+      
 
       {/* ACCREDITATION */}
     {/* <section className="max-w-screen-xl mx-auto my-10"> */}
@@ -519,7 +256,7 @@ export default function Home() {
               viewport={{ once: true, amount: 1 }}
               transition={{
                 duration: 0.5,
-                delay: 0.5,
+                delay: 0.1,
                 ease: [0, 0.71, 0.2, 1.01]
               }}
             />
@@ -624,7 +361,7 @@ export default function Home() {
               viewport={{ once: true, amount: 1 }}
               transition={{
                 duration: 0.5,
-                delay: 0.5,
+                delay: 0.1,
                 ease: [0, 0.71, 0.2, 1.01]
               }}
             />

@@ -3,12 +3,12 @@
 import Image from "next/image";
 import Button from "../Button/Button";
 import { motion, easeIn } from 'framer-motion'
-import "./Hero.css"
+import "./HeroAlt.css"
 
-export default function Hero() {
+export default function HeroAlt() {
   return (
     <div className="bg-white">
-      <div className="hero w-[1196px] m-auto py-40">
+      <div className="hero w-[1196px] m-auto py-20">
         <div className="flex justify-between mb-20">
           <div className="w-5/12">
             <motion.h1 className="text-4xl font-black mb-8"
@@ -66,7 +66,7 @@ export default function Hero() {
               }}
           >
               <div className="w-14 h-14 border border-sky-400 rounded-md flex justify-center items-center">
-                  <Image className="m-auto"src="/gost_icon.svg" alt="Счетчик воды" width="22" height="22"/>
+                  <Image className="m-auto" src="/gost_icon.svg" alt="Счетчик воды" width="22" height="22"/>
               </div>
               <div className="w-3/4">Методика поверки по ГОСТ</div>
           </motion.div>
