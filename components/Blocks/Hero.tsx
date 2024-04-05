@@ -83,7 +83,7 @@ const Hero = () => {
         <>
             <section className="bg-white dark:bg-gray-900">
                 <div className="grid px-4 max-w-screen-xl py-10 mx-auto lg:gap-8 xl:gap-0 lg:py-20 lg:grid-cols-12">
-                    <div className="mr-auto place-self-center lg:col-span-7">
+                    <div className="mr-auto place-self-center lg:col-span-7 order-2 md:order-1">
 
                         <motion.h1
                             initial={{ opacity: 0, y: 50 }}
@@ -92,7 +92,7 @@ const Hero = () => {
                                 duration: 1,
                                 ease: [0, 0.71, 0.2, 1.01]
                             }}
-                            className="max-w-2xl mb-8 text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-5xl dark:text-white">{hero.title}</motion.h1>
+                            className="max-w-2xl mb-8 text-2xl md:text-4xl font-extrabold tracking-tight leading-none md:text-5xl xl:text-5xl dark:text-white">{hero.title}</motion.h1>
                         <motion.p
                             initial={{ opacity: 0, y: 50 }}
                             animate={{ opacity: 1, y: 0 }}
@@ -123,8 +123,8 @@ const Hero = () => {
                             )}
                         </motion.div>
                     </div>
-                    <div className="hidden lg:mt-0 lg:col-span-5 lg:flex">
-                        <motion.img className="m-auto" src={hero.image} alt="Счетчик воды" width="500" height="500"
+                    <div className="lg:mt-0 lg:col-span-5 lg:flex order-1 md:order-2">
+                        <motion.img className="m-auto w-1/2 lg:w-full" src={hero.image} alt="Счетчик воды" width="500" height="500"
                             initial={{ opacity: 0, scale: 0.5 }}
                             animate={{ opacity: 1, scale: 1 }}
                             transition={{
