@@ -4,18 +4,10 @@ import Image from "next/image"
 import Link from "next/link";
 import CityChange from "../CityChange/CityChange";
 import {useCurrentCity} from "@/app/providers/CityProvider";
-import { ICity } from "@/app/interfaces/ICity";
-import { useEffect, useMemo } from "react";
+import { formatPhone } from "@/app/helpers/formatters";
 
 const Header:React.FC = () => {
     const { currentCity, setCurrentCity } = useCurrentCity();
-
-    const phone = useMemo(
-        () => currentCity.phones[0].replace(/\D+/g, '').replace(/(\d{1})(\d{3})(\d{3})(\d{2})(\d{2})/, '+$1 ($2) $3-$4-$5'),
-        [currentCity]
-    )
-
-    
 
     return (
         <header className="">
@@ -73,7 +65,7 @@ const Header:React.FC = () => {
                     <CityChange />
                     <div className="font-extrabold text-xl text-dark-sea">
                         
-                        <a href={`tel:${currentCity.phones[0]}`}>{phone}</a>
+                        <a href={`tel:${currentCity.phones[0]}`}>{formatPhone(currentCity.phones[0])}</a>
                     </div>
                 </div>
                 

@@ -150,11 +150,11 @@ const Hero = () => {
                                 ease: [0, 0.71, 0.2, 1.01]
                             }}
                         >
-                            <div className="px-6 py-4 bg-sky-100 bg-opacity-70 rounded-md text-center text-sky-600">
+                            <div className="px-2 py-4 bg-sky-100 bg-opacity-70 rounded-md text-center text-sky-600">
                                 <a href={feature.link}>
-                                    <h3 className="text-lg font-black whitespace-nowrap">{feature.title.toUpperCase()}</h3>
+                                    <h3 className="md:text-lg font-black whitespace-nowrap">{feature.title.toUpperCase()}</h3>
                                 </a>
-                                <p className="text-sm whitespace-nowrap">{feature.description}</p>
+                                <p className="text-xs md:text-sm whitespace-nowrap">{feature.description}</p>
                             </div>
 
                         </motion.div>

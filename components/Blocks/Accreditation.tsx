@@ -2,7 +2,7 @@
 const Accreditation = () => {
     
     return (
-        <section id="accreditation" className="bg-white dark:bg-gray-900">
+        <section id="accreditation" className="bg-white dark:bg-gray-900 pb-20">
           <div className="py-8 px-4 mx-auto max-w-screen-xl lg:py-16 lg:px-6">
             <div className="mx-auto max-w-screen-md text-center mb-8 lg:mb-12">
               <h2 className="py-8 text-dark-sea text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Помощь в получение аккредитации для поверки счетчиков воды</h2>

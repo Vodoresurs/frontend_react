@@ -1,4 +1,5 @@
 import { CheckCircleIcon, EnvelopeIcon, UserIcon, ClipboardDocumentCheckIcon, ArrowLongRightIcon, ArrowLongDownIcon, BanknotesIcon, ClipboardDocumentIcon } from '@heroicons/react/24/outline'
+import { Fragment } from 'react'
 
 const steps = [
     {
@@ -43,7 +44,7 @@ const renderStepIcon = (icon: string) => {
 
 const Steps = () => {
     return (
-        <section className="w-full bg-dark-sea/80 mt-20 py-12">
+        <section className="w-full bg-dark-sea/80 py-12">
       <div className="max-w-screen-xl mx-auto px-4">
         <div className="flex flex-col lg:flex-row">
           <h2 className="mb-6 text-center text-white text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Схема работы с нами</h2>
@@ -54,8 +55,8 @@ const Steps = () => {
       <div>
         <div className="flex flex-col items-center py-10 md:flex-row">
           {steps.map((step, i) => (
-              <>
-                  <div key={step.text} className="w-1/2 text-center px-3 md:w-1/5">
+              <Fragment key={step.text}>
+                  <div  className="w-full text-center p-3 md:w-1/5">
                       <div className="bg-gray-300 text-dark-sea rounded-lg flex items-center justify-center border border-gray-200">
                           <div className="w-1/3 bg-transparent h-20 flex items-center justify-center icon-step">
                               {renderStepIcon(step.icon)}
@@ -69,7 +70,7 @@ const Steps = () => {
                       <ArrowLongRightIcon className="hidden h-8 w-8 text-gray-300 md:block" />
                       <ArrowLongDownIcon className="h-8 w-8 text-gray-300 md:hidden" />
                   </div>}
-              </>
+              </Fragment>
           ))}
           {/* <div className="w-1/5 text-center px-3">
             <div className="bg-gray-300 text-dark-sea rounded-lg flex items-center justify-center border border-gray-200">
