@@ -22,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ru" className="scroll-smooth">
-      <body className={roboto.className}>
+      <body className={`${roboto.className} dark:bg-gray-800 dark:text-white`}>
         <CityProvider>
           <Header />
           {children}

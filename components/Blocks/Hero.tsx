@@ -138,8 +138,8 @@ const Hero = () => {
             </section>
 
             {/* FEATURES */}
-            <section className="bg-white px-4">
-                <div className="flex flex-wrap justify-between max-w-screen-xl mx-auto mb-20 pb-8 items-baseline md:flex-row xl:flex-nowrap">
+            <section className="bg-white px-4 dark:bg-gray-900">
+                <div className="flex flex-wrap justify-between max-w-screen-xl mx-auto pb-20 items-baseline md:flex-row xl:flex-nowrap">
                     {features.map((feature, i) =>
                         <motion.div key={i} className="p-2 w-1/2 md:w-1/3 xl:w-1/6"
                             initial={{ opacity: 0, x: 50 }}
@@ -150,11 +150,11 @@ const Hero = () => {
                                 ease: [0, 0.71, 0.2, 1.01]
                             }}
                         >
-                            <div className="px-2 py-4 bg-sky-100 bg-opacity-70 rounded-md text-center text-sky-600">
+                            <div className="px-2 py-4 bg-sky-100 bg-opacity-70 rounded-md text-center text-sky-600 dark:bg-gray-800 dark:text-sky-500">
                                 <a href={feature.link}>
                                     <h3 className="md:text-lg font-black whitespace-nowrap">{feature.title.toUpperCase()}</h3>
                                 </a>
-                                <p className="text-xs md:text-sm whitespace-nowrap">{feature.description}</p>
+                                <p className="text-xs md:text-sm whitespace-nowrap dark:text-sky-700">{feature.description}</p>
                             </div>
 
                         </motion.div>

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const Footer:React.FC = () => {
     return (
-        <footer className="mt-10 bg-white">
+        <footer className="mt-10 bg-white dark:bg-gray-800">
             <div className="flex flex-col md:flex-row items-center justify-between max-w-screen-xl m-auto py-10 px-4 gap-4">
                 <div className="flex gap-4 items-start">
                     <Image className="mt-1" src={`/mail.svg`} alt="logo" width="30" height="30"/>
@@ -19,8 +19,8 @@ const Footer:React.FC = () => {
                         <li><Link href="/contact">Контакты</Link></li>
                 </ul>
             </div>
-            <div className="bg-gradient-to-b from-slate-100 to-gray-50 border-slate-100 border-t px-4 dark:bg-gray-800">
-                <div className="flex flex-col md:flex-row items-center gap-4 justify-between max-w-screen-xl m-auto py-4 items-center text-slate-400">
+            <div className="bg--slate-100 border-slate-100 border-t px-4 dark:bg-gray-900 dark:border-gray-700">
+                <div className="flex flex-col md:flex-row items-center gap-4 justify-between max-w-screen-xl m-auto py-4 items-center text-slate-400 ">
                     <div className="md:w-1/6">
                         <Image src={`/Logo_site_slate.svg`} alt="logo" width="200" height="200"/>
                     </div>

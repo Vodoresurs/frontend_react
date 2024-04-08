@@ -56,18 +56,18 @@ const Steps = () => {
         <div className="flex flex-col items-center py-10 md:flex-row">
           {steps.map((step, i) => (
               <Fragment key={step.text}>
-                  <div  className="w-full text-center p-3 md:w-1/5">
-                      <div className="bg-gray-300 text-dark-sea rounded-lg flex items-center justify-center border border-gray-200">
+                  <div className="w-full text-center p-3 md:w-1/5">
+                      <div className="bg-gray-300 text-dark-sea rounded-lg flex items-center justify-center border border-gray-700 dark:bg-gray-900 dark:text-gray-200">
                           <div className="w-1/3 bg-transparent h-20 flex items-center justify-center icon-step">
                               {renderStepIcon(step.icon)}
                           </div>
-                          <div className="w-2/3 bg-gray-200 h-24 flex flex-col items-center justify-center px-1 rounded-r-lg body-step">
+                          <div className="w-2/3 bg-gray-200 h-24 flex flex-col items-center justify-center px-1 rounded-r-lg body-step dark:bg-gray-800 dark:text-gray-200">
                               <h2 className="font-bold text-sm">{step.text}</h2>
                           </div>
                       </div>
                   </div>
                   {(i != steps.length-1) && <div key={i} className="flex-1 flex items-center justify-center">
-                      <ArrowLongRightIcon className="hidden h-8 w-8 text-gray-300 md:block" />
+                      <ArrowLongRightIcon className="hidden h-8 w-8 text-gray-300 md:block dark:text-gray-900" />
                       <ArrowLongDownIcon className="h-8 w-8 text-gray-300 md:hidden" />
                   </div>}
               </Fragment>
