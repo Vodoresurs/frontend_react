@@ -149,14 +149,14 @@ const Hero = () => {
                                 delay: 1 + i / 10,
                                 ease: [0, 0.71, 0.2, 1.01]
                             }}
-                        >
-                            <div className="px-2 py-4 bg-sky-100 bg-opacity-70 rounded-md text-center text-sky-600 dark:bg-gray-800 dark:text-sky-500">
-                                <a href={feature.link}>
+                        ><a href={feature.link}>
+                            <div className="px-2 py-4 bg-sky-100 bg-opacity-70 rounded-md text-center text-sky-600 cursor-pointer hover:bg-opacity-50 dark:bg-gray-800 dark:text-sky-500">
+                                
                                     <h3 className="md:text-lg font-black whitespace-nowrap">{feature.title.toUpperCase()}</h3>
-                                </a>
+                                
                                 <p className="text-xs md:text-sm whitespace-nowrap dark:text-sky-700">{feature.description}</p>
                             </div>
-
+                        </a>
                         </motion.div>
                     )}
                 </div>

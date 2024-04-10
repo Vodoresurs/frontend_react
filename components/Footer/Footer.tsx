@@ -12,11 +12,11 @@ const Footer:React.FC = () => {
                         <a href="mailto:info@aquapoverka.ru" className="block">info@aquapoverka.ru</a>
                     </div>
                 </div>
-                <ul className="flex gap-4 text-gray-500">
-                        <li><Link href="/">Главная</Link></li>
-                        <li><Link href="/poverka">Заказать поверку</Link></li>
-                        <li><Link href="/about">О компании</Link></li>
-                        <li><Link href="/contact">Контакты</Link></li>
+                <ul className="flex flex-wrap justify-between gap-2 text-gray-500">
+                        <li><Link href="/" className="whitespace-nowrap">Главная</Link></li>
+                        <li><Link href="/poverka" className="whitespace-nowrap">Заказать поверку</Link></li>
+                        <li><Link href="/about" className="whitespace-nowrap">О компании</Link></li>
+                        <li><Link href="/contact" className="whitespace-nowrap">Контакты</Link></li>
                 </ul>
             </div>
             <div className="bg--slate-100 border-slate-100 border-t px-4 dark:bg-gray-900 dark:border-gray-700">
