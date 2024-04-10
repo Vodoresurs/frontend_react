@@ -5,9 +5,9 @@ stages:
 Build to stage:
   stage: build
   before_script:
-    - docker-compose -f /var/web/docker-compose.yml down  # Останавливаем контейнер backend перед сборкой
+    - docker-compose -f /var/web/docker-compose.yml down  # Останавливаем контейнеры перед сборкой
   script:
-    - docker-compose -f /var/web/docker-compose.yml build  # Собираем Docker контейнер для backend
+    - docker-compose -f /var/web/docker-compose.yml build  # Собираем Docker контейнеры
   only:
     - develop
   tags:
@@ -16,6 +16,6 @@ Build to stage:
 Deploy to stage:
   stage: deploy
   script:
-    - docker-compose -f /var/web/docker-compose.yml up -d  # Запускаем контейнер backend в фоновом режиме
+    - docker-compose -f /var/web/docker-compose.yml up -d  # Запускаем контейнеры в фоновом режиме
   tags:
     - dev_front
