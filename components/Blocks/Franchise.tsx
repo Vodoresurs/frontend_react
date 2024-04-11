@@ -8,7 +8,7 @@ const franchise = {
         title: "Франшиза поверка счетчиков воды",
         description: "Получите подробную консультацию по телефону или e-mail:",
         contacts: {
-            phone: "+79066764160",
+            phone: "+79507453445",
             email: "info@aquapoverka.ru"
         },
         features: [

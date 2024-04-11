@@ -33,7 +33,7 @@ const hero: IHero = {
             icon: "arrow"
         },
         {
-            text: "+7 (950) 745-3445",
+            text: "+7 (950) 745-34-45",
             link: "callto: +79507453445",
             type: "secondary",
         }

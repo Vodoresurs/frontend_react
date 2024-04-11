@@ -28,7 +28,7 @@ export default function Home() {
     <Products />
 
     {/* SUPPLY */}
-    <section id="website" className="max-w-screen-xl px-4 m-auto rounded-xl">
+    <section id="supply" className="max-w-screen-xl px-4 m-auto rounded-xl">
       <div className="w-full relative flex flex-col justify-between bg-gradient-to-r from-sky-200/60 to-sky-200 p-6 md:p-12 rounded-xl overflow-hidden">
         <div className="md:w-2/3 mb-10 z-10">
           <h2 className="pb-8 text-2xl md:text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Поставка счётчиков воды</h2>

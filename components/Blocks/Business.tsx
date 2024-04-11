@@ -7,7 +7,7 @@ const business = {
     title: "Покупка готового бизнеса по поверке счётчиков",
     text: "",
     contacts: {
-        phone: "+79066764160",
+        phone: "+79507453445",
         email: "info@aquapoverka.ru"
     },
     features: [
@@ -21,7 +21,7 @@ const business = {
 
 const Business = () => {
     return (
-        <div className="bg-gray-100 dark:bg-gray-900 py-14 px-4">
+        <section id="firm" className="bg-gray-100 dark:bg-gray-900 py-14 px-4">
           <div className="max-w-screen-xl mx-auto ">
             <h2 className="pb-8 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">{business.title}</h2>
             <div className="flex flex-col w-full md:flex-row-reverse gap-8">
@@ -53,7 +53,7 @@ const Business = () => {
               </div>
             </div>
           </div>
-        </div>
+        </section>
     )
 }
 

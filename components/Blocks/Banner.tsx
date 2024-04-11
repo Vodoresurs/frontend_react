@@ -20,11 +20,6 @@ const buttons = [
         link: "/poverka",
         type: "primary",
     },
-    {
-      text: "Заказать",
-      link: "/poverka",
-      type: "primary",
-  },
 ]
 
 const Banner = () => {
@@ -58,7 +53,7 @@ const Banner = () => {
           )}
         </div>
         
-        <motion.img className="m-auto absolute bottom-0 right-10 z-0 w-1/2"src="/website.png" alt="Счетчик воды" width="600" height="500"
+        <motion.img className="m-auto w-2/3 absolute bottom-0 right-10 z-0 md:w-1/2"src="/website.png" alt="Счетчик воды" width="600" height="500"
           initial={{ opacity: 0, scale: 0.5 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true, amount: 1 }}
