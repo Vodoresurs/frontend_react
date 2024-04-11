@@ -8,6 +8,7 @@ import Accreditation from "@/components/Blocks/Accreditation";
 import Steps from "@/components/Blocks/Steps";
 import Products from "@/components/Blocks/Products";
 import Banner from "@/components/Blocks/Banner";
+import Business from "@/components/Blocks/Business";
 
 
 export default function Home() {
@@ -20,6 +21,8 @@ export default function Home() {
 
     <Accreditation />
 
+    <Business />
+
     <Steps />
     
     <Products />
@@ -29,7 +32,7 @@ export default function Home() {
       <div className="w-full relative flex flex-col justify-between bg-gradient-to-r from-sky-200/60 to-sky-200 p-6 md:p-12 rounded-xl overflow-hidden">
         <div className="md:w-2/3 mb-10 z-10">
           <h2 className="pb-8 text-2xl md:text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">Поставка счётчиков воды</h2>
-          <div className="flex flex-wrap gap-3 text-sm">
+          <div className="flex flex-col md:flex-row flex-wrap gap-3 text-sm">
             <div>
               <div className="rounded-xl p-2 md:p-4 shadow-sm inline-flex items-center gap-2 bg-slate-50 bg-opacity-10 hover:bg-opacity-20">
                 <CheckCircleIcon className="h-6 w-6"/>
