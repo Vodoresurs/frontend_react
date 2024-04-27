@@ -23,12 +23,12 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="w-[1196px] m-auto">
+      {/* <div className="w-[1196px] m-auto">
         <div className="w-4/6 m-auto rounded-md bg-slate-50 p-14 -mt-10 shadow-lg text-center">
           <h2 className="text-lg font-extrabold mb-10">Стоимость поверки одного счётчика</h2>
           <span className="px-2 py-4 bg-slate-100 rounded-md text-dark-sea font-black text-lg">654 руб.</span>
         </div>
-      </div>
+      </div> */}
 
       <div>
         <div className="w-[1196px] m-auto py-20 text-center">

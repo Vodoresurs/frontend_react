@@ -3,9 +3,13 @@
 import Image from "next/image";
 import Button from "../Button/Button";
 import { motion, easeIn } from 'framer-motion'
+import {useCurrentCity} from "@/app/providers/CityProvider";
 import "./HeroAlt.css"
 
 export default function HeroAlt() {
+
+  const { currentCity } = useCurrentCity();
+
   return (
     <div className="bg-white">
       <div className="hero w-[1196px] m-auto py-20">
@@ -39,7 +43,9 @@ export default function HeroAlt() {
                 ease: [0, 0.71, 0.2, 1.01]
               }}
             >
-              <Button action={() => console.log("click")} text="Оставить заявку" />
+              <a href={`tel:${currentCity.phones[0]}`} className="w-40 inline-flex items-center justify-center px-5 py-3 mr-3 text-base font-medium text-center text-white rounded-lg bg-sky-400 hover:bg-sky-500 focus:ring-4 focus:ring-primary-300 dark:focus:ring-primary-900">
+                  Подробнее
+              </a>
               <p className="text-xs text-gray-400 w-1/2 mt-2 ml-1">заявки выполняются в день обращения или на следующий день</p>
             </motion.div>
           </div>

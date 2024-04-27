@@ -28,13 +28,13 @@ const hero: IHero = {
     buttons: [
         {
             text: "Позвонить",
-            link: "callto: +79507453445",
+            link: "tel: +79507453445",
             type: "primary",
             icon: "arrow"
         },
         {
             text: "+7 (950) 745-34-45",
-            link: "callto: +79507453445",
+            link: "tel: +79507453445",
             type: "secondary",
         }
     ]

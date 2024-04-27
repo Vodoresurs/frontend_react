@@ -14,7 +14,7 @@ const business = {
         "Действующее, официально зарегистрированное юридическое лицо со всеми необходимыми документами, расчетным счетом в банке, системой удаленного доступа к счетам и т.д.",
         "Аккредитация на право проведения ПОВЕРКИ в системе Росаккредитации",
         "Необходимое переносное оборудование для проведения метрологических работ",
-        "Паспорта, инструкция по эксплуатации, свидетельство о поверке, аттестат аккредитации на эталонное оборудование"
+        "Паспорта, инструкция по эксплуатации, свидетельство о поверке на эталонное оборудование"
     ]
 }
 
@@ -26,7 +26,7 @@ const Business = () => {
             <h2 className="pb-8 text-3xl font-extrabold tracking-tight leading-none md:text-4xl xl:text-4xl dark:text-white">{business.title}</h2>
             <div className="flex flex-col w-full md:flex-row-reverse gap-8">
               <div className="w-full md:w-1/2">
-                <Image className="w-full float-bottom rounded-xl object-cover " src="/business-ad.png" alt="франшиза" width="500" height="500"></Image>
+                <Image className="w-full float-bottom rounded-xl object-cover " src="/workers.jpeg" alt="франшиза" width="500" height="500"></Image>
               </div>
               <div className="w-full md:w-1/2">
               <div className="flex flex-wrap">
