@@ -13,7 +13,7 @@ COPY . /app
 WORKDIR /app
 
 # устанавливаем зависимости
-RUN npm install
+RUN npm ci
 
 #
 # ENV PATH /usr/src/app/node_modules/.bin:$PATH

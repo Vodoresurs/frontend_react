@@ -1,6 +1,7 @@
 // import styles from "@/app/components/Construction/Construction.module.scss"
 import "./Construction.css"
 import Image from 'next/image'
+import Link from 'next/link'
 import "@/public/logo-hr.png"
 
 const Construction = () => {
@@ -16,7 +17,7 @@ const Construction = () => {
                 <div className="wave"></div>
             </div>
             <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 ">
-                <span className="text-white"><a href="/">aquapoverka.ru</a> | 2024</span>
+                <span className="text-white"><Link href="/">aquapoverka.ru</Link> | 2024</span>
             </div>
         </div>
     )
